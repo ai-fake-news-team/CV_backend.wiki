@@ -24,5 +24,7 @@ $ python app.py
  * Running on http://localhost:5000/
 ```
 
+# HTMLを返却する
+
 # 参考
 http://www.yoheim.net/blog.php?q=20160505
